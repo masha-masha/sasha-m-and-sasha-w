@@ -30,9 +30,6 @@ export const DialogueLine: React.FC<DialogueLineProps> = ({
      )}
      : <span className="dialogue--poetry">{replica.text}</span>
     </p>
-    // <blockquote key={`poetry-${index}`} className="dialogue--poetry">
-    //  {replica.text}
-    // </blockquote>
    );
 
   case "remark":
